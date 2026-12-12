@@ -1,0 +1,26 @@
+# Build output
+out/
+target/
+build/
+bin/
+*.class
+
+# Packaged files
+*.jar
+*.war
+
+# IntelliJ IDEA (shared project files in .idea/ are kept)
+.idea/workspace.xml
+.idea/shelf/
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+hs_err_pid*
+
+#idea folder
+.idea
