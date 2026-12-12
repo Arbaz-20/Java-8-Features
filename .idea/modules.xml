@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Chapter01_Whats_New_in_Java_8/Chapter01_Whats_New_in_Java_8.iml" filepath="$PROJECT_DIR$/Chapter01_Whats_New_in_Java_8/Chapter01_Whats_New_in_Java_8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter02_Lambda_Expressions/Chapter02_Lambda_Expressions.iml" filepath="$PROJECT_DIR$/Chapter02_Lambda_Expressions/Chapter02_Lambda_Expressions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter03_Functional_Interfaces/Chapter03_Functional_Interfaces.iml" filepath="$PROJECT_DIR$/Chapter03_Functional_Interfaces/Chapter03_Functional_Interfaces.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter04_Built_in_Functional_Interfaces/Chapter04_Built_in_Functional_Interfaces.iml" filepath="$PROJECT_DIR$/Chapter04_Built_in_Functional_Interfaces/Chapter04_Built_in_Functional_Interfaces.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter05_Method_References/Chapter05_Method_References.iml" filepath="$PROJECT_DIR$/Chapter05_Method_References/Chapter05_Method_References.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter06_Default_Static_Methods_in_Interfaces/Chapter06_Default_Static_Methods_in_Interfaces.iml" filepath="$PROJECT_DIR$/Chapter06_Default_Static_Methods_in_Interfaces/Chapter06_Default_Static_Methods_in_Interfaces.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter07_Collections_Framework_Overview/Chapter07_Collections_Framework_Overview.iml" filepath="$PROJECT_DIR$/Chapter07_Collections_Framework_Overview/Chapter07_Collections_Framework_Overview.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter08_List_ArrayList_LinkedList/Chapter08_List_ArrayList_LinkedList.iml" filepath="$PROJECT_DIR$/Chapter08_List_ArrayList_LinkedList/Chapter08_List_ArrayList_LinkedList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter09_Set_HashSet_LinkedHashSet_TreeSet/Chapter09_Set_HashSet_LinkedHashSet_TreeSet.iml" filepath="$PROJECT_DIR$/Chapter09_Set_HashSet_LinkedHashSet_TreeSet/Chapter09_Set_HashSet_LinkedHashSet_TreeSet.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter10_Map_HashMap_LinkedHashMap_TreeMap/Chapter10_Map_HashMap_LinkedHashMap_TreeMap.iml" filepath="$PROJECT_DIR$/Chapter10_Map_HashMap_LinkedHashMap_TreeMap/Chapter10_Map_HashMap_LinkedHashMap_TreeMap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter11_Queue_Deque_PriorityQueue/Chapter11_Queue_Deque_PriorityQueue.iml" filepath="$PROJECT_DIR$/Chapter11_Queue_Deque_PriorityQueue/Chapter11_Queue_Deque_PriorityQueue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter12_Iterating_Collections/Chapter12_Iterating_Collections.iml" filepath="$PROJECT_DIR$/Chapter12_Iterating_Collections/Chapter12_Iterating_Collections.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter13_Sorting_Comparable_Comparator/Chapter13_Sorting_Comparable_Comparator.iml" filepath="$PROJECT_DIR$/Chapter13_Sorting_Comparable_Comparator/Chapter13_Sorting_Comparable_Comparator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter14_Java_8_Map_Enhancements/Chapter14_Java_8_Map_Enhancements.iml" filepath="$PROJECT_DIR$/Chapter14_Java_8_Map_Enhancements/Chapter14_Java_8_Map_Enhancements.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter15_Introduction_to_Streams/Chapter15_Introduction_to_Streams.iml" filepath="$PROJECT_DIR$/Chapter15_Introduction_to_Streams/Chapter15_Introduction_to_Streams.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter16_Intermediate_Operations/Chapter16_Intermediate_Operations.iml" filepath="$PROJECT_DIR$/Chapter16_Intermediate_Operations/Chapter16_Intermediate_Operations.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter17_Terminal_Operations/Chapter17_Terminal_Operations.iml" filepath="$PROJECT_DIR$/Chapter17_Terminal_Operations/Chapter17_Terminal_Operations.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter18_Collectors/Chapter18_Collectors.iml" filepath="$PROJECT_DIR$/Chapter18_Collectors/Chapter18_Collectors.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter19_Primitive_Streams/Chapter19_Primitive_Streams.iml" filepath="$PROJECT_DIR$/Chapter19_Primitive_Streams/Chapter19_Primitive_Streams.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter20_Parallel_Streams/Chapter20_Parallel_Streams.iml" filepath="$PROJECT_DIR$/Chapter20_Parallel_Streams/Chapter20_Parallel_Streams.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter21_Optional/Chapter21_Optional.iml" filepath="$PROJECT_DIR$/Chapter21_Optional/Chapter21_Optional.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter22_Date_Time_API/Chapter22_Date_Time_API.iml" filepath="$PROJECT_DIR$/Chapter22_Date_Time_API/Chapter22_Date_Time_API.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter23_Other_Useful_Additions/Chapter23_Other_Useful_Additions.iml" filepath="$PROJECT_DIR$/Chapter23_Other_Useful_Additions/Chapter23_Other_Useful_Additions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter24_Mini_Project_Employee_Analytics/Chapter24_Mini_Project_Employee_Analytics.iml" filepath="$PROJECT_DIR$/Chapter24_Mini_Project_Employee_Analytics/Chapter24_Mini_Project_Employee_Analytics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter26_Practice_Exercises_with_Solutions/Chapter26_Practice_Exercises_with_Solutions.iml" filepath="$PROJECT_DIR$/Chapter26_Practice_Exercises_with_Solutions/Chapter26_Practice_Exercises_with_Solutions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java_8.iml" filepath="$PROJECT_DIR$/.idea/Java_8.iml" />
+    </modules>
+  </component>
+</project>
